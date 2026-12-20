@@ -1,0 +1,17 @@
+# Heart of the Machine -- How unlocks work
+
+**status:** research-integrated
+**last_reconciled:** 2026-12-19
+
+How things become available: the rules the unlock tables follow, and where each kind of unlock row is listed. Local source: the unlock tables.
+
+Every unlockable in `1_Unlock` (466 rows), grouped by what it grants. Counts by granted type: Job 192, Equipment 109, Consumable 44, Concept 37, Unit 34, Resource 20, Vehicle 12, Ability 11, Structure 3, other 4. Counts by condition kind (a row can have several): contemplation or event choice 113, project completion or intended outcome 112, automatic at a chapter 91, automatic at an Intelligence Class 81, game-code-only grant 68, chained from another unlock 63, Daring Shop purchase 24, crossover 23, exploration site 17, key-message choice 14, dialog 13, city flag 12, investigation 10, street-sense 9. Five rows carry `unlock: unknown` with the gap named in the row (Todo placeholder, NanoSeedReadied_Nanotech, WarJuggernaut, MechByproducts, HiddenMachineCore).
+_source: GameData/Configuration/1_Unlock/Unlock_Jobs.xml, GameData/Configuration/1_Unlock/Unlock_Equipment.xml, GameData/Configuration/1_Unlock/Unlock_Concepts.xml, GameData/Configuration/DaringPurchase/DaringPurchases.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: mechanic_ [Single source -- verify · class:datamining]
+
+How the grant kinds work (rule of thumb with documented exceptions): a thing stays hidden while its unlock row is not owned (`is_locked_before_unlock`); rows are granted by a chapter or Intelligence Class threshold, by a project outcome, by a contemplation choice, by a crossover, by a Daring Shop purchase, or by a chain from another unlock. Exceptions found: (1) unlock rows with `never_visibly_show_notification_of_unlock` grant silently, (2) `blocked_if_city_flag_is_true` rows are withheld in some timelines (see the line below this paragraph), (3) project outcome unlocks come in two kinds: `on_outcome_unlock_instant_N` pays on completion while `if_intended_outcome_unlock_instant_N` pays only when that outcome had been chosen as the intended one, (4) some rows are quiet unlocks in simplified-complexity play only.
+_source: GameData/Configuration/1_MachineProject/_MachineProject.metadata, GameData/Configuration/1_Unlock/_Unlock.metadata (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: mechanic_ [Single source -- verify · class:datamining]
+
+Exception (2) in full: `blocked_if_city_flag_is_true` rows are withheld in a timeline that is past its final doom.
+_source: GameData/Configuration/1_MachineProject/_MachineProject.metadata, GameData/Configuration/1_Unlock/_Unlock.metadata (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · vector: mechanic_ [Single source -- verify · class:datamining]
+
+Unlock rows by what they grant: jobs and structures in [unlocks_jobs.md](unlocks_jobs.md); equipment in [unlocks_equipment.md](unlocks_equipment.md); units and vehicles in [unlocks_units.md](unlocks_units.md); consumables and abilities in [unlocks_consumables.md](unlocks_consumables.md); resources, concepts and the rest in [unlocks_other.md](unlocks_other.md).

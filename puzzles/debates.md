@@ -1,0 +1,31 @@
+# Heart of the Machine -- Debates
+
+**status:** research-integrated
+**last_reconciled:** 2026-12-20
+
+How it works: a debate is a pattern puzzle. Rhetorical actions belong to categories; a target group is weak to two categories; you win by arranging actions of the requested category in a shape (the reward pattern) while managing the opponent's mistrust and defiance.
+_source: GameData/Configuration/1_NPCDebateScenarioType/NPCDebateScenarioTypes.xml, 1_NPCDebateAction/NPCDebateActions.xml, 1_NPCDebateReward/NPCDebateRewards.xml, 1_NPCDebateTargetGroup/NPCDebateTargetGroups.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
+
+Scenarios (10): extract information from a criminal, a SecForce member, a corporate military member, a corporate executive, a rebel leader, the wealthy class, the working class and a criminal robot; "Convince Initial Lost Kid" and "Petition Magistrate". Each ends in the handlers WinDebate or LoseDebate.
+_source: GameData/Configuration/1_NPCDebateScenarioType/NPCDebateScenarioTypes.xml, 1_NPCDebateAction/NPCDebateActions.xml, 1_NPCDebateReward/NPCDebateRewards.xml, 1_NPCDebateTargetGroup/NPCDebateTargetGroups.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: structure_ [Single source -- verify · class:datamining]
+
+Actions (21): Verbal Slap, Sneering Insult, Fiery Rhetoric, Physically Threaten, Threaten Cohort, Threaten Family, Encourage Disobedience, Appeal To Morality, Appeal To Honor, Sorrowful Anecdote, Offer Hope, Tout Power, Assert Authority, Assert Dominance, Misleading Anecdote, Falsify Statistics, Reasoned Argument, Infrasound, Reveal Evidence, Quote Statistics, Vision Of Beauty.
+_source: GameData/Configuration/1_NPCDebateScenarioType/NPCDebateScenarioTypes.xml, 1_NPCDebateAction/NPCDebateActions.xml, 1_NPCDebateReward/NPCDebateRewards.xml, 1_NPCDebateTargetGroup/NPCDebateTargetGroups.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Single source -- verify · class:datamining]
+
+Each scenario sets per-action intensity: a target multiplier plus changes to mistrust and defiance. In the criminal-extraction scenario Fiery Rhetoric uses multiplier 0.5 and +15 mistrust, Threaten Cohort +15 mistrust and -10 defiance, Appeal To Morality 0.5 and -5 mistrust, Appeal To Honor -10 mistrust.
+_source: GameData/Configuration/1_NPCDebateScenarioType/NPCDebateScenarioTypes.xml, 1_NPCDebateAction/NPCDebateActions.xml, 1_NPCDebateReward/NPCDebateRewards.xml, 1_NPCDebateTargetGroup/NPCDebateTargetGroups.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: mechanic_ [Single source -- verify · class:datamining]
+
+Reward patterns (15): Row3 and Column2 are difficulty 1; TUp, TDown, Column2x2 are 2; Column2x2LimitedA/B are 3; Row3x3LimitedA/B and Column2LimitedA are 4; Row3x3Limited is 5; TUpLimited, TDownLimited, Row3x3 and Column2LimitedB are 6. The text: "Arrange any actions from the {0} category in the pattern shown"; "Limited" variants forbid actions on red squares.
+_source: GameData/Configuration/1_NPCDebateScenarioType/NPCDebateScenarioTypes.xml, 1_NPCDebateAction/NPCDebateActions.xml, 1_NPCDebateReward/NPCDebateRewards.xml, 1_NPCDebateTargetGroup/NPCDebateTargetGroups.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: puzzle_ [Single source -- verify · class:datamining]
+
+Score bonuses: TUp and TDown double the score, TUpLimited triples it, and rewards improve the player's least-used category skill.
+_source: GameData/Configuration/1_NPCDebateScenarioType/NPCDebateScenarioTypes.xml, 1_NPCDebateAction/NPCDebateActions.xml, 1_NPCDebateReward/NPCDebateRewards.xml, 1_NPCDebateTargetGroup/NPCDebateTargetGroups.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: mechanic_ [Single source -- verify · class:datamining]
+
+Achievements: On The Merits (win with no bonuses), Bonus Merit (one or more bonuses), Double Bonus (two or more), Triple Word Score (three or more).
+_source: GameData/Configuration/Achievement/Achievements.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic · achievement: TRIPLE_WORD_SCORE, ON_THE_MERITS, DOUBLE_BONUS, BONUS_MERIT · achievement-hidden: no, no, no, no · trigger_type: mastery, mastery, mastery, mastery_ [Single source -- verify · class:datamining]
+
+Debates start from the Force Conversation ability, which only some androids have (can be added in the Hardware tab); hovering an enemy shows how many conversations you can force.
+_source: https://steamcommunity.com/app/2001070/discussions/0/596265829152104456 (Steam developer FAQ, posted 2025-02-03, edited 2025-02-10); GameData/Configuration/1_AbilityType/*.xml, 1_ActorPerk/ActorPerk_General.xml, 1_ActorFeat/ActorFeats_General.xml, 1_ActorStatus/AStatuses_Basic.xml (local game files, version 2.010) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Confirmed: 2 sources, 1 languages]
+
+In Early Access the developer called debate "a mechanic added very late in development" and under-represented (not checked against the current version (2.010)); the demo has it only once or twice after the prologue, and a player found the button never lit again.
+_source: https://steamcommunity.com/app/2001070/discussions/2/596265234378814559 (Steam demo feedback thread, 2025-01-27, developer reply) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Single source -- verify · class:official-pr]
