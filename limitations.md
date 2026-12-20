@@ -9,7 +9,7 @@ Sources that look useful but could not be read, plus the parts of the game this 
 
 ## Block types
 - **paywall** -- content gated behind a subscription or article limit
-- **cloudflare** -- Cloudflare bot challenge / 403 / 503 from the fetch tool
+- **cloudflare** -- the site returned a bot challenge (403 / 503)
 - **video-only** -- YouTube or other video where the answer is shown visually; no readable text equivalent
 - **age-gate** -- content blocked behind age verification
 - **cookie-wall** -- popup or consent flow that broke the fetch
@@ -39,7 +39,7 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 
 ### Arcen Games forum and wiki
 - Source: https://forums.arcengames.com/heart-of-the-machine/ and https://wiki.arcengames.com/index.php?title=Heart_of_the_Machine
-- Block type: cloudflare for plain fetches (HTTP 403 on 2026-12-19); a local browser fetch later read the wiki's `HotM:` pages (see "Developer wiki pages" below). The forum is an archive with no board for this game (404 for the board address; the front page shows posts up to 2021 and a pointer to Discord). The wiki's main page `Heart_of_the_Machine` exists but is empty; the content sits under the `HotM:` prefix.
+- Block type: cloudflare (the site returned a bot challenge, HTTP 403 on 2026-12-19); the wiki's pages were read later, namely the `HotM:` pages (see "Developer wiki pages" below). The forum is an archive with no board for this game (404 for the board address; the front page shows posts up to 2021 and a pointer to Discord). The wiki's main page `Heart_of_the_Machine` exists but is empty; the content sits under the `HotM:` prefix.
 - Why it matters: likely the richest community source for mechanics.
 - What was gained: the wiki pages listed below; nothing from the forum.
 - Best alternative: the game's own data tables and in-game handbook, which every mechanics claim here cites.
@@ -150,8 +150,8 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 ## What is thin or not covered
 
 - Single-source datamining: most of what the guide says about unlocks and research domains, territory control and city timelines and dooms rests on the game's data tables alone, with no outside source to cross-check. Families in the base-game overview (`mechanics.md` and the `items/` and `sections/` files that carry them): unlocks and research domains, territory control, and city timelines and dooms. Nothing outside the game's own files and shipped code supports these three, and most of the overview rests on those files alone.
-- What a player on the default dials sees: the dials start at enemy 0 and puzzle 1, a line shows only when both dials cover it, and in this guide every claim's enemy tier equals its puzzle tier. So at the defaults only the spoiler-free facts (tier none) show, and the rest wait for the enemy dial to be raised, even though the game has almost no combat. Raising the enemy dial one step at a time is the way to see more; the puzzle dial alone changes nothing here.
-- Hacking is thinly covered: the guide has about six sourced claims on it, and no puzzle walkthroughs are included.
+- What a player on the default dials sees: the dials start at enemy 0 and puzzle 1, a line shows only when both dials cover it, and in this guide every claim's enemy tier equals its puzzle tier. So at the defaults only the spoiler-free facts (tier none) show, and the rest wait for the dials to be raised, even though the game has almost no combat. Raise both dials together, one step at a time (the guide tags each fact the same on both); a line shows only once both are high enough.
+- Hacking is thinly covered: the hacking file has 14 sourced claims and no puzzle walkthroughs.
 - Per-achievement community strategy beyond the data file's own trigger text (video sources were unreachable).
 - Equipment stat values, per-cohort standing mechanics, and the unlock chains the tables do not state (marked `unlock: unknown` or `[unlock-chain incomplete -- source unknown]` where relevant).
 - Build recommendations from community consensus: no outside build guide was reached, so the builds in `items/builds.md` are derived from the tables.

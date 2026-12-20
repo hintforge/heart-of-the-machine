@@ -3,7 +3,7 @@
 **status:** research-integrated
 **last_reconciled:** 2026-12-20
 
-Add-on (Kinship) ending content is story-tier unless a line carries a lower tier; the reader withholds it until the enemy dial is raised to 3. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files; the overview and scope are in [`../sections/kinship.md`](../sections/kinship.md).
+Add-on (Kinship) ending content is story-tier unless a line carries a lower tier; the reader withholds it until both dials are at 3. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files; the overview and scope are in [`../sections/kinship.md`](../sections/kinship.md).
 
 ## The three ending scenarios
 

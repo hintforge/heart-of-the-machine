@@ -46,7 +46,7 @@ def one_object(out: str) -> dict:
     return json.loads(lines[0])
 
 
-def test_reads_fields_and_marks_them_candidate(world):
+def test_reads_fields_and_marks_them_confirmed(world):
     save = fx.make_save(world["saves"] / "Autosave Neoterisk Turn 16.save",
                         [("FixAlpha", True), ("FixUnknown", False)])
     code, out, err = run(world, "--file", str(save))
@@ -60,7 +60,7 @@ def test_reads_fields_and_marks_them_candidate(world):
     assert ("city", "Neoterisk") in got
     assert ("active_project", fx.SAFE_PROJECT) in got
     assert ("investigation", "Examine Water Purification") in got
-    assert all(f["status"] in ("candidate", "confirmed") for f in o["fields"])
+    assert all(f["status"] == "confirmed" for f in o["fields"])
     assert o["errors"] == []
 
 
@@ -192,4 +192,4 @@ def test_real_save_copy():
     assert p.returncode == 0, p.stdout + p.stderr
     o = one_object(p.stdout)
     assert o["fields"], o
-    assert all(f["status"] in ("candidate", "confirmed") for f in o["fields"])
+    assert all(f["status"] == "confirmed" for f in o["fields"])

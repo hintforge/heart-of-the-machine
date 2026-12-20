@@ -20,8 +20,8 @@ and 1); otherwise it prints as "withheld". A name the corpus never mentions also
 prints as "withheld". A save name that contains any corpus name above your dials
 prints as "withheld" whole.
 
-Every field is "candidate" until someone checks it against the game screen
-(see FIELD_STATUS below).
+Every field is marked "confirmed" (checked against the game screen) or
+"candidate" (not yet checked); see FIELD_STATUS below.
 
 Usage:
     python save_watcher.py                       # newest save
@@ -59,12 +59,14 @@ GUIDE_ROOT = Path(__file__).resolve().parent
 SNAPSHOT_DIR = GUIDE_ROOT / "save_state"
 
 # Field status: "candidate" (read from saves, meaning not yet checked on screen)
-# or "confirmed" (checked against the game screen).
+# or "confirmed" (checked against the game screen). Chapter, city, open
+# projects and investigation were compared with the running game on 2026-12-20
+# (version 2.010) and matched.
 FIELD_STATUS = {
-    "chapter": "candidate",
-    "city": "candidate",
-    "active_project": "candidate",
-    "investigation": "candidate",
+    "chapter": "confirmed",
+    "city": "confirmed",
+    "active_project": "confirmed",
+    "investigation": "confirmed",
 }
 
 TIER_WORDS = {"none": 0, "progression": 1, "late-game": 2, "story": 3}

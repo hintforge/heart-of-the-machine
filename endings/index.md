@@ -3,7 +3,7 @@
 **status:** research-integrated
 **last_reconciled:** 2026-12-20
 
-Index of the endings and how to reach each. Endings are story-tier: the reader withholds them until the enemy dial is raised to 3. Add-on endings are listed here, in files marked as add-on content.
+Index of the endings and how to reach each. Endings are story-tier: the reader withholds them until both dials are at 3. Add-on endings are listed here, in files marked as add-on content.
 
 | File | Ending | Status |
 |---|---|---|

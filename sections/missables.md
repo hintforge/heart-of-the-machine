@@ -25,6 +25,7 @@ Things that can be lost or locked out, with the file that holds the full claim. 
 | Achievement "Taking Extra Care": finish Chapter One with nobody dying of exposure (window: Chapter One) | [achievements.md](../achievements.md) | progression |
 | Achievement "Practiced Pacifist": finish Chapter One with no murders and no combat kills (window: start of Chapter One) | [achievements.md](../achievements.md) | progression |
 | Achievement "Ashes On More Ashes": finish Chapter One by choosing fire (window: Chapter One) | [achievements.md](../achievements.md) | story |
+| (Kinship) If you plan the Ecology storyline, engage the Geneticist Exalter early: before turn 400 of the first doom set on normal difficulty (earlier on Hard and Extreme); the Fracturing doom set has no such deadline. | [sections/kinship_storylines.md](kinship_storylines.md) | progression |
 | (Kinship) Ecology storyline: engage the Geneticist Exalter before their death in the fourth doom of a base-game doom set, or prevent that death; the Fracturing doom set avoids it. | [sections/kinship_storylines.md](kinship_storylines.md) | story |
 | (Kinship) Animal uplift and the Ecology T3 need the Geneticist Exalter engaged before they die; if the raccoons are already uplifted the character may die afterwards. | [sections/kinship_storylines.md](kinship_storylines.md) | story |
 | (Kinship) Starting a T3 goal locks the timeline into that ending; a Baurcorp-contact death can lock out the transcendence arc. | [endings/kinship.md](../endings/kinship.md) | late-game |

@@ -27,6 +27,7 @@ Each independently testable relationship gets its own DEP row and audit. A genui
 | Edge ID | Action | Window | Consequence | tier | Source files |
 |---------|--------|--------|-------------|------|--------------|
 | SEQ-001 | Keep the character "Tech 4000" alive | Prologue for Original Body; Chapter One for Preserved Body | Dying earlier closes the window for that achievement. | progression | sections/missables.md, sections/prologue.md, achievements.md |
+| SEQ-002a | (Kinship) Engage the Geneticist Exalter early, if you plan the Ecology storyline | Before turn 400 of the first doom set on normal difficulty (earlier on Hard and Extreme); the Fracturing doom set has no such deadline | The Ecology storyline needs the character engaged. | progression | sections/kinship_storylines.md, sections/missables.md |
 | SEQ-002 | (Kinship) Engage the Geneticist Exalter | Before the fourth doom of the first doom set (Religious Schism, turn 400); the Fracturing doom set avoids that death | The Ecology storyline and animal uplift need the character alive; later it may die. | story | sections/kinship_storylines.md, sections/missables.md, sections/timelines.md, sections/story_notes.md, mechanics.md |
 
 ## Stitch run log

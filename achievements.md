@@ -4506,7 +4506,7 @@ _source: https://steamcommunity.com/stats/2001070/achievements (Steam achievemen
 - **puzzle-tier:** 2
 - **spoiler:** late-game
 
-### (Kinship) Compassionate Arachnid"
+### (Kinship) Compassionate Arachnid
 
 - **id:** COMPASSIONATE_ARACHNID
 - **hidden:** no
