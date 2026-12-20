@@ -1,4 +1,4 @@
-# Heart of the Machine: a Hintforge companion
+# Heart of the Machine — Hintforge Companion
 
 A spoiler-controlled hint guide for Heart of the Machine, for any AI agent that can read files on your computer. It answers from this guide's files, not from memory, and only as far as the spoiler level you set.
 
