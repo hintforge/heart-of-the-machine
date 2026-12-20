@@ -1,7 +1,7 @@
 # Heart of the Machine -- Kinship: conflicting accounts
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-20
 
 Add-on (Kinship) content. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files. The overview and scope are in [`kinship.md`](kinship.md). Where the public sources disagree with each other or with the base install; both values are kept.
 
@@ -37,5 +37,5 @@ _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (develo
 (Kinship) Tuomian Calm variants: one variant against an ending that "became two messages". Unresolved.
 _source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067938988 (Steam announcement "Kinship Launches Tomorrow! Release Info & Content Overview", 2026-10-11); GameData/Configuration/1_GFlag/GFlags_Behavioral.xml:50-51 (local game file, version 2.010) · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story · vector: lore_ [Contradicted across sources -- see notes]
 
-(Kinship) Age of the wiki: its Kinship page was last edited 2026-09-22, three weeks before launch, and later patches changed numbers (rotary spin, debate thresholds 1600/1700 to 1200/1300 for two Unorthodox Revealers debates, art structure cost ). Any number taken only from the wiki should be read as pre-launch.
+(Kinship) Age of the wiki: its Kinship page was last edited 2026-09-22, three weeks before launch, and later patches changed numbers (rotary spin, debate thresholds 1600/1700 to 1200/1300 for two Unorthodox Revealers debates, art structure cost from 1.5 million to 150,000 microbuilders). Any number taken only from the wiki should be read as pre-launch.
 _source: https://wiki.arcengames.com/index.php?title=HotM:Post_Kinship (developer wiki release notes 2.000 to 2.010, last modified 2026-12-14) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: mechanic_ [Single source -- verify · class:official-pr]

@@ -2,8 +2,8 @@
 game-data folder and a tiny tagged corpus. All names are made up for the tests,
 so no test file carries a real spoiler.
 
-The writer mirrors the game's serializer (ArcenUniversal.dll ArcenFileSerializer,
-format notes in save_schema.md): bits least significant first, a 4-byte footer
+The writer mirrors the game's serializer (ArcenUniversal.dll ArcenFileSerializer):
+bits least significant first, a 4-byte footer
 offset, 7-bit field codes, collapsing ints for name and string indexes, and a
 footer holding the field names and string tables.
 """

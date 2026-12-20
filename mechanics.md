@@ -144,8 +144,11 @@ _source: GameData/Configuration/0_Language/Lng_Common.xml:33 (local game file, v
 How it works: from Intelligence Class 4 you can run several parallel timelines (each a fresh generated city). Each timeline runs on a doom clock chosen from a doom set; completing timeline goals earns meta resources that carry across timelines. Crossovers are things earned in other timelines that echo into this one.
 _source: https://pcgamer.com/games/strategy/heart-of-the-machine-review (PC Gamer review, 2026-03); GameData/Configuration/1_CityTimelineDoomType/CityTimelineDoomTypes.xml, 1_CityTimelineStartType/CityTimelineStartTypes.xml, 1_CityTimelineCrossover/CityTimelineCrossovers.xml and CityTimelineCrossovers_Ch2.xml, 1_TimelineGoal/TimelineGoals_L1.xml, _L2.xml, _L3.xml, _Side.xml (local game files, version 2.010) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 languages]
 
-Doom sets in the base game (Kinship adds a third; see `sections/kinship_doom_set.md`): "Vorsiber's Wrath" (default; your first experience) and "International Scrutiny" (harder; the 11 ExoCorps get involved and dooms arrive irregularly).
+Doom sets in the base game: "Vorsiber's Wrath" (default; your first experience) and "International Scrutiny" (harder; the 11 ExoCorps get involved and dooms arrive irregularly).
 _source: GameData/Configuration/1_CityTimelineDoomType/CityTimelineDoomTypes.xml, 1_CityTimelineStartType/CityTimelineStartTypes.xml, 1_CityTimelineCrossover/CityTimelineCrossovers.xml and CityTimelineCrossovers_Ch2.xml, 1_TimelineGoal/TimelineGoals_L1.xml, _L2.xml, _L3.xml, _Side.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · vector: structure_ [Single source -- verify · class:datamining]
+
+(Kinship) The add-on adds a third doom set; see `sections/kinship_doom_set.md`.
+_source: https://store.steampowered.com/app/4565610/Heart_of_the_Machine__Kinship/ (Steam listing for the add-on, captured 2026-12-19) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Single source -- verify · class:official-pr]
 
 Press: every 100 turns or so a small or medium catastrophe hits, after a default 1000 turns the Final Doom leaves the city post-apocalyptic but playable, and delaying it may take multiple timelines.
 _source: https://pcgamer.com/games/strategy/heart-of-the-machine-review (PC Gamer review, 2026-03); GameData/Configuration/1_CityTimelineDoomType/CityTimelineDoomTypes.xml, 1_CityTimelineStartType/CityTimelineStartTypes.xml, 1_CityTimelineCrossover/CityTimelineCrossovers.xml and CityTimelineCrossovers_Ch2.xml, 1_TimelineGoal/TimelineGoals_L1.xml, _L2.xml, _L3.xml, _Side.xml (local game files, version 2.010) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · vector: mechanic_ [Confirmed: 2 sources, 1 languages]
@@ -222,7 +225,7 @@ _source: GameData/Configuration/1_MetaChapter/MetaChapters.xml, 1_MetaResourceTy
 Count: the data file has 285 entries; the Steam stats page lists 385, which is the 285 base-game set plus 100 in one add-on set; all 285 base names match Steam names exactly.
 _source: GameData/Configuration/Achievement/Achievements.xml (local game files, version 2.010); https://steamcommunity.com/stats/2001070/achievements (Steam global achievements page) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Confirmed: 2 sources, 1 languages]
 
-Epic list: every entry carries an Epic achievement set id and an Epic XP value of 5 or 10; no entry is Epic-only, so the "platform's added entries" caveat does not apply to the base set.
+Epic list: every entry carries an Epic achievement set id and an Epic XP value of 5 or 10; no entry is Epic-only.
 _source: GameData/Configuration/Achievement/Achievements.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Single source -- verify · class:datamining]
 
 Collection tags: Prologue, ChapterOne, StoryMoment, Violence, Peace, NoMurderRoutes, NoKillRoutes, SideChallenge, SideExploration, DangerousChoices, SarcasticAccomplishments, EpicUnlocks, HardMode, ExtremeMode, Debates and Hacking, plus further tags for later-chapter content and one per timeline goal.
@@ -231,7 +234,7 @@ _source: GameData/Configuration/Achievement/Achievements.xml (local game files, 
 Murder definition: killing non-combatants, destroying civilian-occupied buildings (even by accident), attempting to kill underage combatants; accidental deaths and deaths by third parties are not murder.
 _source: https://steamcommunity.com/app/2001070/discussions/0/596265829152104456 (Steam developer FAQ, posted 2025-02-03, edited 2025-02-10); GameData/Configuration/1_MachineHandbookEntry/MachineHandbookEntries.xml (local game files, version 2.010); GameData/Configuration/Achievement/Achievements.xml (local game files, version 2.010) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Confirmed: 2 sources, 1 languages]
 
-Add-on boundary: the 100 further achievements on the platform list belong to the add-on; they are in `achievements.md` under the headings that begin "Kinship".
+(Kinship) Add-on boundary: the 100 further achievements on the platform list belong to the add-on; they are in `achievements.md` under the headings that begin "Kinship".
 _source: https://steamcommunity.com/stats/2001070/achievements (Steam global achievements page) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Single source -- verify · class:datamining]
 
 Completing everything is put at a minimum of 175 hours by the developer (pre-release post, as quoted by PC Gamer).
@@ -243,7 +246,7 @@ _source: https://steamcommunity.com/app/2001070/discussions/0/596265829152104456
 Cross-timeline accumulation: many side challenges count "across any number of timelines" (for example defeating 100 snipers) while others are per timeline.
 _source: GameData/Configuration/Achievement/Achievements.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: missable_ [Single source -- verify · class:datamining]
 
-How it works: 285 base-game achievements, each tagged in the data with collections that say what kind of challenge it is. Most Tier 1 goals have the same four siblings: a plain completion, a no-murder version, a Hard-mode version and an Extreme-mode version. The per-achievement resolution list is in "Achievement Coverage" at the end.
+How it works: 285 base-game achievements, each tagged in the data with collections that say what kind of challenge it is. Most Tier 1 goals have the same four siblings: a plain completion, a no-murder version, a Hard-mode version and an Extreme-mode version. The per-achievement list is in `achievements.md`.
 _source: GameData/Configuration/Achievement/Achievements.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:datamining]
 
 ## Equipment, equipment collections and suggestions

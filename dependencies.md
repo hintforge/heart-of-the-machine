@@ -27,7 +27,7 @@ Each independently testable relationship gets its own DEP row and audit. A genui
 | Edge ID | Action | Window | Consequence | tier | Source files |
 |---------|--------|--------|-------------|------|--------------|
 | SEQ-001 | Keep the character "Tech 4000" alive | Prologue for Original Body; Chapter One for Preserved Body | Dying earlier closes the window for that achievement. | progression | sections/missables.md, sections/prologue.md, achievements.md |
-| SEQ-002 | (Kinship) Engage the Geneticist Exalter | Before the fourth doom of the first doom set (Religious Schism, turn 400); the Fracturing doom set avoids that death | The Ecology storyline and animal uplift need the character alive; later it may die. | progression | sections/kinship_storylines.md, sections/missables.md, sections/timelines.md, sections/story_notes.md, mechanics.md |
+| SEQ-002 | (Kinship) Engage the Geneticist Exalter | Before the fourth doom of the first doom set (Religious Schism, turn 400); the Fracturing doom set avoids that death | The Ecology storyline and animal uplift need the character alive; later it may die. | story | sections/kinship_storylines.md, sections/missables.md, sections/timelines.md, sections/story_notes.md, mechanics.md |
 
 ## Stitch run log
 
@@ -39,7 +39,7 @@ Each independently testable relationship gets its own DEP row and audit. A genui
 
 ## Corpus inconsistencies
 
-Stitch's per-edge convergence audit (see [`stitch_and_zipper.md`](https://github.com/hintforge/builder/blob/main/stitch_and_zipper.md) Phase B) populates this section when a candidate edge's cited sources contradict each other. Each row records the contradiction; resolving it is the user's call (or a follow-up doctor / ingestion run). Edges blocked on an unresolved entry are NOT written to the tables above until the inconsistency is closed.
+This section lists places where two cited sources disagree; it is empty.
 
 | Detected | Files | Conflicting values | Suspected authoritative source | Status |
 |----------|-------|--------------------|--------------------------------|--------|

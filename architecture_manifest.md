@@ -20,7 +20,7 @@ vector-extensions: puzzles, npcs, factions, endings
 - `puzzles/` -- discrete puzzle-like challenges (hacking scenarios, debates, investigations) with hint ladders, indexed by `puzzles/index.md`
 - `npcs/` -- named individual NPCs (any `entity-status`: hostile, friendly, convertible, party, neutral), indexed by `npcs/index.md`
 - `factions/` -- group entities the player has a relationship with (corporations, cults, rebels, religions, social classes), indexed by `factions/index.md`
-- `endings/` -- multiple-endings files indexed by `endings/index.md`; add-on endings live in `kinship_*` files marked as add-on content
+- `endings/` -- multiple-endings files indexed by `endings/index.md`; add-on endings live in `endings/kinship.md`, marked as add-on content
 
 ## Notes
 

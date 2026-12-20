@@ -1,9 +1,9 @@
 # Heart of the Machine -- Kinship add-on: overview
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-20
 
-Kinship is the add-on released 2026-10-12 (Steam app 4565610; it needs the base game). Every Kinship fact in this guide comes from public sources and was not checked against the add-on's own game files: the add-on is not installed on the build machine. Add-on content is marked by a leading "(Kinship)" on its line, table row or achievement entry, and a table row's `tier` cell always holds a plain tier (none, progression, late-game or story).
+Kinship is the add-on released 2026-10-12 (Steam app 4565610; it needs the base game). Every Kinship fact in this guide comes from public sources; the add-on's own game files were not available to check. Add-on content is marked by a leading "(Kinship)" on its line, table row or achievement entry, and a table row's `tier` cell always holds a plain tier (none, progression, late-game or story).
 
 | file | what it holds |
 |---|---|

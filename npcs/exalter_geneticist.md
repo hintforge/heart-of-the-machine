@@ -1,7 +1,7 @@
 # Exalter Geneticist
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-20
 **class:** npcs
 **entity-id:** exalter_geneticist
 **entity-status:** convertible
@@ -28,7 +28,7 @@ Each row below repeats a claim from the file named in the last column; the claim
 
 | summary | tier | where |
 |---|---|---|
-| (Kinship) Prerequisite to watch: if you plan the Ecology storyline, engage the Geneticist Exalter before their death in the fourth doom of a base-game doom set, or prevent that death; the Fracturing doom set avoids that death. | progression | [sections/kinship_storylines.md](../sections/kinship_storylines.md) |
+| (Kinship) Prerequisite to watch: if you plan the Ecology storyline, engage the Geneticist Exalter before their death in the fourth doom of a base-game doom set, or prevent that death; the Fracturing doom set avoids that death. | story | [sections/kinship_storylines.md](../sections/kinship_storylines.md) |
 | (Kinship) Pursuing animal uplift and the Ecology T3 needs the Geneticist Exalter engaged before they die; if the raccoons are already uplifted the character may die afterwards. | story | [sections/kinship_storylines.md](../sections/kinship_storylines.md) |
 
 _source: derived from the claims linked in each row · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_

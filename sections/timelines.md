@@ -16,8 +16,11 @@ _source: GameData/Configuration/1_TimelineGoal/TimelineGoals_L2.xml, GameData/Co
 Goals are advanced by contemplation events that carry `primary_path_for_goals`, `one_path_to_goals`, `can_alter_goals` or `ends_goals`; most of those events need minimum chapter 2.
 _source: GameData/Configuration/1_NPCEvent/Contemplation_Ch2.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: mechanic_ [Single source -- verify · class:datamining]
 
-Two doom sets in the base game (Kinship adds a third; see `kinship_doom_set.md`): Vorsiber's Wrath (10 events, turns 100 to 1000) and International Scrutiny (10 events, irregular turns 10 to 545). The final doom is not a game over; the timeline continues as a post-apocalypse.
+Two doom sets in the base game: Vorsiber's Wrath (10 events, turns 100 to 1000) and International Scrutiny (10 events, irregular turns 10 to 545). The final doom is not a game over; the timeline continues as a post-apocalypse.
 _source: GameData/Configuration/1_CityTimelineDoomType/CityTimelineDoomTypes.xml (local game files, version 2.010); CodeExternal/HotMExternalVisualizationCode/src/Logic/Dooms/VorsiberWrathHelper.cs (C# source shipped with the game, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · vector: mechanic_ [Single source -- verify · class:datamining]
+
+(Kinship) The add-on adds a third doom set; see `kinship_doom_set.md`.
+_source: https://store.steampowered.com/app/4565610/Heart_of_the_Machine__Kinship/ (Steam listing for the add-on, captured 2026-12-19) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: mechanic_ [Single source -- verify · class:official-pr]
 
 The wiki states that dooms begin from Chapter Two every 100 turns and that Hard and Extreme shorten the clock (500 and 300 turns), which matches the table.
 _source: GameData/Configuration/1_CityTimelineDoomType/CityTimelineDoomTypes.xml (local game files, version 2.010); https://wiki.arcengames.com/index.php?title=HotM:Game_Difficulty (Arcen developer wiki, Game Difficulty page last modified 2026-01-30 (before the 1.0 release of 2026-03-06), captured 2026-12-19) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: mechanic_ [Confirmed: 2 sources, 1 languages]

@@ -1,7 +1,7 @@
 # Heart of the Machine -- Structure types
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-20
 
 Every structure type with its build cost, the unlock that grants it and the jobs it hosts. Jobs that unlock later are listed on their own row in [jobs.md](jobs.md). Local source: the structure and job tables. Role: the structure side. The same unlock gates are read from the job side in [jobs.md](jobs.md) and from the unlock side in [unlocks_jobs.md](unlocks_jobs.md); kept as separate views on purpose, and the unlock rows are the source for a gate.
 
@@ -10,7 +10,7 @@ Every structure type with its build cost, the unlock that grants it and the jobs
 220 jobs, 91 of them hidden before an unlock; 126 structure types, 120 of them locked before an unlock. The job classes are 22: Gathering, Electrical, Mining, Factory, Refinery, Hydrology, Nutrition, four storage classes (Simple, Sanitized, Sterile, Volatile), Trap, Area Boost, Maintenance, Housing, Animal Husbandry, Human Worksite, Human Recruitment, Networking, Computing, Mainframe and Military.
 _source: GameData/Configuration/1_MachineJob/Jobs_Common.xml, GameData/Configuration/1_MachineJobClass/MachineJobClasses.xml, GameData/Configuration/1_MachineStructureType/StructureTypes.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: item_ [Single source -- verify · class:datamining]
 
-89 unlock rows are granted automatically on reaching Chapter Two, so most structures and jobs appear at that moment rather than by research; see the chapter auto-unlock table above.
+89 unlock rows are granted automatically on reaching Chapter Two, so most structures and jobs appear at that moment rather than by research; see the chapter auto-unlock table in `sections/progression.md`.
 _source: GameData/Configuration/1_Unlock/Unlock_Jobs.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: mechanic_ [Single source -- verify · class:datamining]
 
 A Chapter One tutorial hands the starter set (Microbuilders, Slurry Spiders, Wind Power, Storage) through projects, not through the unlock table.

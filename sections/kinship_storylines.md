@@ -1,7 +1,7 @@
 # Heart of the Machine -- Kinship: the storylines
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-20
 
 Add-on (Kinship) content. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files. The overview and scope are in [`kinship.md`](kinship.md). One section per storyline: Ecology, Religion, Crime, Transcendence and the small Art arc.
 
@@ -47,7 +47,7 @@ _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (develo
 _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story · vector: lore_ [Single source -- verify · class:official-pr]
 
 (Kinship) Prerequisite to watch: if you plan the Ecology storyline, engage the Geneticist Exalter before their death in the fourth doom of a base-game doom set, or prevent that death; the Fracturing doom set avoids that death.
-_source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067938988 (Steam announcement "Kinship Launches Tomorrow! Release Info & Content Overview", 2026-10-11) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: missable · missable: yes · entity: exalter_geneticist · entity-status: convertible · entity-hidden: yes_ [Single source -- verify · class:official-pr]
+_source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067938988 (Steam announcement "Kinship Launches Tomorrow! Release Info & Content Overview", 2026-10-11) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: missable · missable: yes · entity: exalter_geneticist · entity-status: convertible · entity-hidden: yes_ [Single source -- verify · class:official-pr]
 > see npcs/exalter_geneticist.md for full summary
 > **Cross-system dependency** -- see `dependencies.md` SEQ-002.
 

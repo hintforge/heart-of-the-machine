@@ -1,9 +1,9 @@
 # Heart of the Machine -- Endings (Kinship add-on)
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-20
 
-Add-on (Kinship) ending content is story-tier unless a line carries a lower tier; the reader withholds it until the story dial is raised. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files; the overview and scope are in [`../sections/kinship.md`](../sections/kinship.md).
+Add-on (Kinship) ending content is story-tier unless a line carries a lower tier; the reader withholds it until the enemy dial is raised to 3. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files; the overview and scope are in [`../sections/kinship.md`](../sections/kinship.md).
 
 ## The three ending scenarios
 
@@ -69,7 +69,7 @@ _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (develo
 (Kinship) The War Of The Green: sledges and troopships green the city; enemies try to capture sapient animals and if Vorsiber collects too many it can broker a deal with the space nations without the machine and nuke it into the post-apocalypse; at 50% greening the second stage turns every military POI hostile (puppet bases from Civil Spycraft defect and fight beside the machine) or the Stalker mech, which greens the ground under it and kills humans as it moves (counted as murders), is invented.
 _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: boss_ [Single source -- verify · class:official-pr]
 
-(Kinship) War's End: Vorsiber sends 20 high-altitude transports to evacuate the humans; all sheltered-human housing is removed at once and only the new long-term housing can shelter anyone afterwards, so humans stay only if it is built before the transports arrive, and,.
+(Kinship) War's End: Vorsiber sends 20 high-altitude transports to evacuate the humans; all sheltered-human housing is removed at once and only the new long-term housing can shelter anyone afterwards, so humans stay only if it is built before the transports arrive.
 _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22); GameData/Configuration/1_GFlag/GFlags_Behavioral.xml:167-168 (local game file, version 2.010); GameData/Configuration/1_MachineJob/Jobs_Housing.xml:6, 28 (local game file, version 2.010); GameData/Configuration/1_MachineJob/Jobs_ZCyber_T3s.xml:165 (local game file, version 2.010) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: build · missable: yes_ [Confirmed: 2 sources, 1 languages]
 
 (Kinship) The two Steam achievements for the final state read "The Invasive Species" ("There are no humans left in your city. Just you and the sapient animals.") and "All Clients Great And Small" ("The remaining humans live as equals among the uplifted, just another client species."); that these are the two variants the overview counts is an inference.

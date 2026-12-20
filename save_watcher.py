@@ -4,7 +4,7 @@ Reads a Heart of the Machine save READ-ONLY and prints one JSON object with a
 short, spoiler-gated summary: the game version, the chapter, the city, the
 projects that are open on your checklist and any open investigations.
 
-How the save is read (details: save_schema.md):
+How the save is read:
   - A `.save` file is gzip. Inside is the game's own bit-packed format: a 4-byte
     footer offset, a stream of fields, and a footer that holds the field names
     and the game ids those fields point to.
@@ -20,8 +20,8 @@ and 1); otherwise it prints as "withheld". A name the corpus never mentions also
 prints as "withheld". A save name that contains any corpus name above your dials
 prints as "withheld" whole.
 
-Every field is "candidate" until someone checks it against the game screen;
-save_schema.md records which fields are "confirmed".
+Every field is "candidate" until someone checks it against the game screen
+(see FIELD_STATUS below).
 
 Usage:
     python save_watcher.py                       # newest save
@@ -59,7 +59,7 @@ GUIDE_ROOT = Path(__file__).resolve().parent
 SNAPSHOT_DIR = GUIDE_ROOT / "save_state"
 
 # Field status: "candidate" (read from saves, meaning not yet checked on screen)
-# or "confirmed" (checked against the game screen). Keep in step with save_schema.md.
+# or "confirmed" (checked against the game screen).
 FIELD_STATUS = {
     "chapter": "candidate",
     "city": "candidate",
