@@ -57,10 +57,10 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 - Apparent coverage: possibly an interactive map; location inventory incomplete.
 - Best alternative: none read. A member could open it in a browser.
 
-### Epic launch interview and two reviews
-- Sources: https://store.epicgames.com/news/heart-of-the-machine-launch-interview-artificial-general-intelligence-4x-rpg, https://report.wand.com/reviews/heart-of-the-machine-review, https://tryhardguides.com/heart-of-the-machine-early-access-review/
-- Block type: cloudflare (HTTP 403; not bypassed)
-- Best alternative: the PC Gamer and Steam Deck HQ reviews and the Steam developer FAQ, which were read.
+### One early-access review
+- Source: https://tryhardguides.com/heart-of-the-machine-early-access-review/
+- Block type: cloudflare (HTTP 403 on 2026-12-19 and again on 2026-12-24; not bypassed)
+- Best alternative: the Epic launch interview and the Wand Report review (9 out of 10) opened on 2026-12-24 and were read; both describe the game and gave no rule the guide lacked.
 
 ### Russian-language beginner guide
 - Source: https://rutab.net/b/games/2026/03/07/serdce-mashiny-polnyy-gayd-dlya-nachinayuschih-po-igrovomu-processu-interfeysu-i-boyu.html
@@ -80,7 +80,8 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 - Block type: access-not-checked (the add-on's own game files were not available to check)
 - Why it matters: Kinship (released 2026-10-12) adds story, endings, enemy units and feats. Its names and numbers cannot be checked against the game's own files.
 - What was gained: the add-on is covered from public sources and marked as add-on content in `sections/kinship.md` and its `kinship_*` files, `endings/kinship.md` and the Kinship entries of `achievements.md`. Kinship was researched from public sources and none of it was checked against Kinship's own game files.
-- Independence: the store listing, the Steam posts, the developer wiki and the developer diary are all by the developer, and the press pages repeat the release text. No Kinship fact has two independent authors, only two publications, and no independent review or player guide of the add-on was found in English, German or Chinese searches.
+- Independence: the store listing, the Steam posts, the developer wiki and the developer diary are all by the developer, and the press pages repeat the release text. Two player videos with captions were read on 2026-12-24; they back a few numbers (named in those source lines). No written review or guide by a player was found in English, German or Chinese searches.
+- Code: the base install holds the add-on's project code (`Projects_DLC1.cs`), read on 2026-12-24. It gives win and loss rules and built-in numbers, not the add-on's tables of units, prices and equipment.
 - Base-install notes: a Kinship line that cites a file under `GameData/Configuration/` describes the base install's own note about the add-on (internal prefix `DLC1_`), not the add-on's content files. Names found only in those notes are marked as such, and `sections/kinship_conflicts.md` lists where they disagree with the public pages.
 - Best alternative: press and editorial coverage and community pages, marked as add-on content.
 
@@ -93,15 +94,15 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 - Games Press (https://www.gamespress.com/heart-of-the-machine-kinship-dlc-out-now, its German copy and the release-date announcement): block type login-required; only the first paragraph is public. Not bypassed.
 - Epic Games Store page (https://store.epicgames.com/p/heart-of-the-machine-kinship-b140e1): HTTP 403. The GOG page was not fetched; the Steam listing carries the same text.
 - Japanese editorial gamer.ne.jp (https://www.gamer.ne.jp/news/202610130025/): block type cloudflare. Not bypassed.
-- Steam discussion threads for the add-on: only the front page was saved; no thread was opened. Two add-on wiki redirects lead to a page that was not read. The listing's "View the manual" link was not followed.
-- Four player videos about the add-on were found (titles and descriptions read, speech not): https://www.youtube.com/watch?v=ihWQWh6TIwg, https://www.youtube.com/watch?v=oUk05ERsMOg, https://www.youtube.com/watch?v=anRVSAH5T18 and https://www.youtube.com/watch?v=fkj_xtohcIs. The first two are the likeliest to show the spider mech and the Religion storyline in play.
+- Steam discussion threads: the add-on has no board of its own. The latest reply page of the 90 newest threads on the game's board was read on 2026-12-24; the search page answered HTTP 429. Two add-on wiki redirects lead to a page that was not read. The listing's "View the manual" link was not followed.
+- Player videos: captions of https://www.youtube.com/watch?v=ihWQWh6TIwg and https://www.youtube.com/watch?v=oUk05ERsMOg were read on 2026-12-24 (machine-made captions, the picture not seen). Neither states the spider mech's price. Captions of https://www.youtube.com/watch?v=anRVSAH5T18 and https://www.youtube.com/watch?v=fkj_xtohcIs answered HTTP 429.
 
 ### Kinship add-on -- not covered
-- The giant spider mech's resource price and build time: no source gives one; the gates (an engineering skill requirement and an eligible single-cell military base) are covered.
+- The giant spider mech's resource price and build time: no source gives one, and the add-on table that holds it is not in the base install; the gates (an engineering skill requirement and an eligible single-cell military base) are covered.
 - Each of the 41 new enemy units, 14 consumables, 21 equipment pieces and 41 feats: only the examples the developer names are recorded; no statistic was read from any public page.
 - Where each animal species is stocked, and which genetics labs host them: the wiki says only "a genetics lab" [location inventory incomplete].
-- Per-battle numbers at hard, extreme and misery: the wiki gives some for normal only.
-- Any independent review or player guide of the add-on, and the add-on's Reddit threads, Steam discussion threads and Steam reviews.
+- Per-battle numbers at hard, extreme and misery: covered for the battles in `sections/kinship_other_features.md`, from the shipped code's built-in values. The War Of The Green's loss limit by difficulty sits in the add-on's own table and is missing.
+- Any written review or player guide of the add-on, and the add-on's Reddit threads and Steam reviews (the review call answers with the store's front page).
 - The wiki's add-on pages predate launch; later patches changed some numbers (see `sections/kinship_conflicts.md`), so a number taken only from the wiki should be read as pre-launch.
 
 ### Add-on content in the base-game data
@@ -141,7 +142,7 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 
 ### Progression content not covered
 - Unit and equipment statistics (damage, armor, hit points): the tables carry them; this guide lists only how things unlock.
-- Cohort attitude and standing thresholds, deal-level effects beyond the table columns, and per-event result detail (the logic is in game code that was not traced).
+- Deal-level effects beyond the table columns, and per-event result detail (the logic is in game code that was not traced).
 - The text of the Chapter One alternate-path decisions beyond what the project table shows; the Prologue branch rules (they live in game code that was not traced).
 - Which victories show the banner that advances the counter to Chapter Five (the code loops up to Chapter Five; the call chain to the tier check was not traced).
 - The save-file format and any save reader are not part of the progression tables.
@@ -153,10 +154,9 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 - What a player on the default dials sees: the dials start at enemy 0 and puzzle 1, a line shows only when both dials cover it, and in this guide every claim's enemy tier equals its puzzle tier. So at the defaults only the spoiler-free facts (tier none) show, and the rest wait for the dials to be raised, even though the game has almost no combat. Raise both dials together, one step at a time (the guide tags each fact the same on both); a line shows only once both are high enough.
 - Hacking is thinly covered: the hacking file has 14 sourced claims and no puzzle walkthroughs.
 - Per-achievement community strategy beyond the data file's own trigger text (video sources were unreachable).
-- Equipment stat values, per-cohort standing mechanics, and the unlock chains the tables do not state (marked `unlock: unknown` or `[unlock-chain incomplete -- source unknown]` where relevant).
+- Equipment stat values, and the unlock chains the tables do not state (marked `unlock: unknown` or `[unlock-chain incomplete -- source unknown]` where relevant).
 - Build recommendations from community consensus: no outside build guide was reached, so the builds in `items/builds.md` are derived from the tables.
 - Controls and keybinding recommendations beyond the handbook entries; accessibility rebinds.
-- How each NPC cohort's attitude is computed.
 
 ## Always-blocked categories
 

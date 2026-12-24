@@ -1,9 +1,9 @@
 # Heart of the Machine -- Kinship: the giant spider mech
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-24
 
-Add-on (Kinship) content. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files. The overview and scope are in [`kinship.md`](kinship.md). The mech unlocked by the first Religion goal: how it is unlocked, built and used.
+Add-on (Kinship) content. Kinship facts here come from public sources and, where a source line names it, the add-on code that ships inside the base game; the add-on's own data files were not available. The overview and scope are in [`kinship.md`](kinship.md). The mech unlocked by the first Religion goal: how it is unlocked, built and used.
 
 ## The giant spider mech
 
@@ -28,8 +28,8 @@ _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (develo
 (Kinship) Cost: no source gives a resource price for the Silk Matriarch; the only stated gates are 500 engineering skill and an eligible single-cell military base.
 _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: build_ [Single source -- verify · class:official-pr]
 
-(Kinship) Use: on completion the base becomes the player's with a new POI type, but its troops and mechs stay hostile; the project "Defend The Monstrosity" then requires holding the spider for 10 turns while it and the main base are attacked, can be rebuilt and retried, and cannot switch to another base; the game suggests saving first.
-_source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: boss_ [Single source -- verify · class:official-pr]
+(Kinship) Use: on completion the base becomes the player's with a new POI type, but its troops and mechs stay hostile; the project "Defend The Monstrosity" then requires holding the spider for 10 turns while it and the main base are attacked, can be rebuilt and retried, and cannot switch to another base; the game suggests saving first. If the spider falls, the count of 10 starts over.
+_source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22); CodeExternal/HotMExternalVisualizationCode/src/Logic/Projects/Projects_DLC1.cs (C# source shipped with the game, version 2.010) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: boss_ [Single source -- verify · class:official-pr]
 
 (Kinship) Where to place it: a base near the player's own structures, away from other enemy bases or near the map edge is easier; a base in the middle of the map surrounded by other bases means fighting every mech in each of them, which is "extremely difficult" on normal and "close to impossible" on hard or extreme; running The Fracturing's corporate infighting at the same time makes it worse.
 _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: nav_ [Single source -- verify · class:official-pr]

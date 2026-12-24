@@ -1,9 +1,9 @@
 # Heart of the Machine -- Kinship: conflicting accounts
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-20
+**last_reconciled:** 2026-12-24
 
-Add-on (Kinship) content. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files. The overview and scope are in [`kinship.md`](kinship.md). Where the public sources disagree with each other or with the base install; both values are kept.
+Add-on (Kinship) content. Kinship facts here come from public sources and, where a source line names it, the add-on code that ships inside the base game; the add-on's own data files were not available. The overview and scope are in [`kinship.md`](kinship.md). Where the public sources disagree with each other or with the base install; both values are kept.
 
 ## Conflicting accounts
 
@@ -25,8 +25,11 @@ _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (develo
 (Kinship) Misery turns to the final doom under The Fracturing: the 2.002 notes say 152 (replacing 146) and, a few lines later, 148. Unresolved; hard 340 and extreme 227 appear once each.
 _source: https://wiki.arcengames.com/index.php?title=HotM:Post_Kinship (developer wiki release notes 2.000 to 2.010, last modified 2026-12-14) · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · vector: mechanic_ [Contradicted across sources -- see notes]
 
-(Kinship) Get Back To Work loss thresholds: the wiki gives 40 (normal), 24 (hard), 28 (extreme), (16); the numbers are not in order of difficulty and the last is in brackets, so a typing slip is likely. Quoted, not repaired.
-_source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22) · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: boss_ [Contradicted across sources -- see notes]
+(Kinship) Get Back To Work loss thresholds: the wiki gives 40 (normal), 24 (hard), 28 (extreme), (16). The code shipped with the game has the same four numbers in order of difficulty: 40 normal, 28 hard, 24 extreme, 16 misery. Settled for the code; the wiki swapped hard and extreme.
+_source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22); CodeExternal/HotMExternalVisualizationCode/src/Logic/Projects/Projects_DLC1.cs (C# source shipped with the game, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: boss_ [Single source -- verify · class:datamining]
+
+(Kinship) Schelling Point's size: the wiki gives 40 masts, reached over 8 cycles in steps of 4; the shipped code falls back to 72 masts in steps of 8. The code reads the add-on's own table first, which the base install does not hold, so which number the current version uses is open. Both kept.
+_source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22); CodeExternal/HotMExternalVisualizationCode/src/Logic/Projects/Projects_DLC1.cs (C# source shipped with the game, version 2.010) · capture: manual_paste · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: boss_ [Contradicted across sources -- see notes]
 
 (Kinship) Finale achievement name: "Fiery Persistence" on Steam and "Steady Hand" in the base install's note; the condition is the same, so one of them is a working title.
 _source: https://steamcommunity.com/stats/2001070/achievements (Steam achievement list, group Kinship, captured 2026-12-19); GameData/Configuration/1_GFlag/GFlags_Behavioral.xml:138-139 (local game file, version 2.010) · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: missable_ [Contradicted across sources -- see notes]

@@ -1,13 +1,13 @@
 # Heart of the Machine -- Cohort groups, deals and missions
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-24
 
 The cohort groups, the 13 deals with their costs and benefits, and the missions and city events. Local source: the cohort, deal, mission and event tables.
 
 ## NPC cohorts, deals, missions and events
 
-220 cohorts in 36 groups; the largest are Gang (54), Federated Corporation (18), Space Nations (14), Militant Rebels (14), Exo Corps (11), Vorsiber Atomic B (11), Law Firm (9) and PMC (7). Standing numbers per cohort are not in the tables (gap: attitude logic lives in the game code).
+220 cohorts in 36 groups; the largest are Gang (54), Federated Corporation (18), Space Nations (14), Militant Rebels (14), Exo Corps (11), Vorsiber Atomic B (11), Law Firm (9) and PMC (7). No cohort has a standing number; how one turns on you is in `mechanics.md` (the paragraphs on cohort anger).
 _source: GameData/Configuration/1_NPCCohort/NPCCohorts_Criminal.xml, GameData/Configuration/1_NPCCohort/NPCCohorts_Corporations.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: mechanic_ [Single source -- verify · class:datamining]
 
 13 deals (NPCDeal_Ch1 and NPCDeal_Ch2): each names a related cohort, a maximum level (5 in the rows read), a cost or income per turn, and a benefit; deals are started by project outcomes (`deal_to_start_N`) or events.

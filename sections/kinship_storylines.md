@@ -1,9 +1,9 @@
 # Heart of the Machine -- Kinship: the storylines
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-20
+**last_reconciled:** 2026-12-24
 
-Add-on (Kinship) content. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files. The overview and scope are in [`kinship.md`](kinship.md). One section per storyline: Ecology, Religion, Crime, Transcendence and the small Art arc.
+Add-on (Kinship) content. Kinship facts here come from public sources and, where a source line names it, the add-on code that ships inside the base game; the add-on's own data files were not available. The overview and scope are in [`kinship.md`](kinship.md). One section per storyline: Ecology, Religion, Crime, Transcendence and the small Art arc.
 
 ## Ecology storyline
 
@@ -86,8 +86,8 @@ _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (develo
 (Kinship) Killing one of the four emissaries (slayer mode) gives the "Null Response" ending of the religious path: the T2 and beyond stay possible but the three main benefit forks are lost.
 _source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22); GameData/Configuration/1_GFlag/GFlags_Behavioral.xml:203-204 (local game file, version 2.010) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story · vector: lore_ [Confirmed: 2 sources, 1 languages]
 
-(Kinship) T2 Theological Accelerant: contemplation "Answering The Mail" starts "Doctrinal Activities", Vorsiber sends an ultimatum with a five-turn timer, then the battle "Get Back To Work" (10 turns; lose it by losing 40 historic temples or structures on normal, with other counts given for harder modes).
-_source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · vector: boss · entity: vorsiber_atomic · entity-hidden: yes_ [Single source -- verify · class:official-pr]
+(Kinship) T2 Theological Accelerant: contemplation "Answering The Mail" starts "Doctrinal Activities", Vorsiber sends an ultimatum with a five-turn timer, then the battle "Get Back To Work": survive 10 turns. On normal it is lost once 40 historic temples and structures of yours, counted together, are gone.
+_source: https://wiki.arcengames.com/index.php?title=HotM:DLC1_-_Kinship (developer wiki, page last modified 2026-09-22); CodeExternal/HotMExternalVisualizationCode/src/Logic/Projects/Projects_DLC1.cs (C# source shipped with the game, version 2.010); https://www.youtube.com/watch?v=oUk05ERsMOg (player video, WanderVODs, 2026-10-23, captions read) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · vector: boss · entity: vorsiber_atomic · entity-hidden: yes_ [Confirmed: 3 sources, 1 languages]
 > see factions/vorsiber_atomic.md for full summary
 
 (Kinship) Theological Accelerant forks: a loss forks to "Setting The Terms" (capture executives and troopers, keep a Bag-And-Tag Site) and ends with the "Victory Through Subterfuge" outcome; a win forks to "The Battle For Souls" (Concordant against The Unrecanted; Choir Vessels convert 6 believers each per turn).

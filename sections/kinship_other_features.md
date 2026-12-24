@@ -1,9 +1,9 @@
 # Heart of the Machine -- Kinship: other named features
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-24
 
-Add-on (Kinship) content. Every Kinship fact here comes from public sources and was not checked against the add-on's own game files. The overview and scope are in [`kinship.md`](kinship.md). Setpiece battles, feats and perks, enemy units, structures, equipment and the side narratives.
+Add-on (Kinship) content. Kinship facts here come from public sources and, where a source line names it, the add-on code that ships inside the base game; the add-on's own data files were not available. The overview and scope are in [`kinship.md`](kinship.md). Setpiece battles, feats and perks, enemy units, structures, equipment and the side narratives.
 
 ## New setpiece battles
 
@@ -18,6 +18,31 @@ _source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_ann
 
 (Kinship) The add-on's setpiece battles play battle music (2.004).
 _source: https://wiki.arcengames.com/index.php?title=HotM:Post_Kinship (developer wiki release notes 2.000 to 2.010, last modified 2026-12-14) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: settings_ [Single source -- verify · class:official-pr]
+
+### Battle numbers by difficulty
+
+(Kinship) Numbers that change with difficulty, from the add-on code that ships inside the base game. They are the code's built-in values; the add-on's own table, which the base install lacks, can replace them. Where a public page or a player's video states the same number, it agrees, except the size of Schelling Point (see `sections/kinship_conflicts.md`).
+
+| battle | what the number is | normal | hard | extreme | misery | tier |
+|---|---|---|---|---|---|---|
+| (Kinship) Get Back To Work | temples and structures gone, together, that lose it | 40 | 28 | 24 | 16 | late-game |
+| (Kinship) Setting The Terms | soldiers to turn, and as many executives | 15 | 16 | 16 | 16 | late-game |
+| (Kinship) The Battle For Souls | Choir Vessels to silence | 5 | 6 | 7 | 8 | late-game |
+| (Kinship) The Battle For Souls | believers converted that lose it | 48 | 36 | 25 | 15 | late-game |
+| (Kinship) The Battle For Souls | Choir Vessels at once | 1 | 1 | 2 | 2 | late-game |
+| (Kinship) Compelling Evidence | extra enemy arrivals a turn once the ambush is set | 2 | 4 | 6 | 8 | story |
+| (Kinship) Unauthorized Reallocation | arson arrivals a turn added to the 2 to 16 that grow with your forest | 0 | 2 | 4 | 7 | progression |
+| (Kinship) Schelling Point | turns before the bombardment | 50 | 40 | 32 | 28 | story |
+| (Kinship) Schelling Point | turns to hold every mast | 5 | 7 | 10 | 12 | story |
+| (Kinship) The Inevitable Response | samples stolen that lose it | 15 | 12 | 8 | 5 | story |
+
+_source: CodeExternal/HotMExternalVisualizationCode/src/Logic/Projects/Projects_DLC1.cs (C# source shipped with the game, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: boss_ [Single source -- verify · class:datamining]
+
+(Kinship) Habitat Stocking pays out in steps: at 2, 5 and 8 species introduced. Cane toads and deer are the two it requires; after those it ends when you say no more or when every species open to you is in.
+_source: CodeExternal/HotMExternalVisualizationCode/src/Logic/Projects/Projects_DLC1.cs (C# source shipped with the game, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · vector: mechanic_ [Single source -- verify · class:datamining]
+
+(Kinship) Annihilation From Above ends when the raid becomes too costly: each Goleri aircraft you bring down counts 400, and the built-in target is 6,000, so 15 aircraft. Invasive Species works the same way: 20 for each collector drone and 4 for each screen mech, towards a built-in 260.
+_source: CodeExternal/HotMExternalVisualizationCode/src/Logic/Projects/Projects_DLC1.cs (C# source shipped with the game, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · vector: boss_ [Single source -- verify · class:datamining]
 
 
 ## 50+ feats and perks, 75+ capabilities
