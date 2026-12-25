@@ -123,8 +123,9 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 - A third-party walkthrough site (pixelnitro.com) described mechanics that the game's tables do not contain and was discarded as unreliable.
 
 ### Reddit threads (progression)
-- Not read: the thread "A flowchart of goals as of Update 8" (2025-02-24, by a community member), the pinned Key Resources post (links to a Hacking Guide, Beginner's Guide, Engineering Guide and Aggro/Alarms/Awareness guide) and the patch-note posts. [Reddit source unreachable -- canonical URL: https://www.reddit.com/r/HeartOfTheMachine/]
-- Access check: the front page loaded (titles only); the search page was blocked by a network challenge; the thread pages were not opened and the older-site, `.json` and archive routes were not tried for the flowchart thread.
+- Not read: the thread "A flowchart of goals as of Update 8" (2025-02-24, by a community member) and the patch-note posts. [Reddit source unreachable -- canonical URL: https://www.reddit.com/r/HeartOfTheMachine/]
+- Read on Steam instead (2026-12-21): the publisher's hacking, beginner's, engineering, and aggro and alarms guides, which match the titles in the pinned Key Resources post, and the developer's guide to science. The first versions date from Early Access; where a guide and the 2.010 game files disagree, this guide follows the files.
+- Access check: the search page was blocked by a network challenge again on 2026-12-21, and the feed search returned nothing.
 
 ### Non-English sources and video
 - Checked, nothing non-English was reached for the progression topics: one Japanese-language search found nothing on this game, and the wiki's Machine Handbook translations were listed but not opened. This is a gap, not proof that none exists.
@@ -137,7 +138,7 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 
 ### How the unlock, project, structure, job and cohort tables were made
 - These tables are a one-off extract from the game's data files and shipped code at version 2.010 (Steam build 27398239), read on 2026-12-19. To check or refresh these tables after a game update, re-read the files each table's source line names.
-- Where no source states how something is granted, the row says `unlock: unknown` and names the gap (five unlock rows, each marked `unlock: unknown` in the `items/unlocks*.md` tables), instead of guessing from the name.
+- Where no source states how something is granted, the row says `unlock: unknown` and names the gap (four unlock rows, each marked `unlock: unknown` in the `items/unlocks*.md` tables), instead of guessing from the name.
 - The earlier draft's "ungated things" lists were not kept: most of the equipment, consumables, abilities and jobs they called ungated are granted by an unlock row. A job's own "hidden before an unlock" setting is an extra visibility lock; the normal lock is the unlock row.
 
 ### Progression content not covered
@@ -152,7 +153,7 @@ For every useful map, tracker, database or completion tool supplied, recalled or
 
 - Single-source datamining: most of what the guide says about unlocks and research domains, territory control and city timelines and dooms rests on the game's data tables alone, with no outside source to cross-check. Families in the base-game overview (`mechanics.md` and the `items/` and `sections/` files that carry them): unlocks and research domains, territory control, and city timelines and dooms. Nothing outside the game's own files and shipped code supports these three, and most of the overview rests on those files alone.
 - What a player on the default dials sees: the dials start at enemy 0 and puzzle 1, a line shows only when both dials cover it, and in this guide every claim's enemy tier equals its puzzle tier. So at the defaults only the spoiler-free facts (tier none) show, and the rest wait for the dials to be raised, even though the game has almost no combat. Raise both dials together, one step at a time (the guide tags each fact the same on both); a line shows only once both are high enough.
-- Hacking is thinly covered: the hacking file has 14 sourced claims and no puzzle walkthroughs.
+- Hacking is thinly covered: the hacking file has 20 sourced claims and no puzzle walkthroughs.
 - Per-achievement community strategy beyond the data file's own trigger text (video sources were unreachable).
 - Equipment stat values, and the unlock chains the tables do not state (marked `unlock: unknown` or `[unlock-chain incomplete -- source unknown]` where relevant).
 - Build recommendations from community consensus: no outside build guide was reached, so the builds in `items/builds.md` are derived from the tables.

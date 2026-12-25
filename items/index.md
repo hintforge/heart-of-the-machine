@@ -23,4 +23,5 @@ Units, equipment, resources, abilities, upgrades and structures. Add-on (Kinship
 | [`projects.md`](projects.md) | research domains and every machine project with what starts it and what each outcome grants | research-integrated |
 | [`structures.md`](structures.md) | every structure type: cost, unlock and hosted jobs | research-integrated |
 | [`jobs.md`](jobs.md) | every job: hosting structure, unlock gate, limits, cost; command-mode items | research-integrated |
+| [`job_outputs.md`](job_outputs.md) | every job: what it makes and uses each turn, storage it adds, power it needs | research-integrated |
 | [`units.md`](units.md) | how units, vehicles and equipment unlock; every perk and feat | research-integrated |

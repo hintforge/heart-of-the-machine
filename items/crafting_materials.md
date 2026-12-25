@@ -5,6 +5,13 @@
 
 Ordinary, strategic and meta resources. Local source: the resource tables of the game data.
 
+## Where Elemental Slurry comes from
+
+- **Slurry Spiders** (job; hosted by a Machine Digsite): "Deploys tiny mechanical spiders to make Elemental Slurry from material scavenged from the environment." Needs 30 x 5cmSpiders internal robotics; costs 125 Elemental Slurry; base output value 9000.
+- **Slurry Mine** (job; hosted by a Bunker): "Mines elemental slurry in larger quantities than spiders." Needs 2 x 3mHauler internal robotics; costs 600 Neodymium; unlock gate in `jobs.md`; base output value 33600.
+
+_source: GameData/Configuration/1_MachineJob/Jobs_Common.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: item_ [Single source -- verify · class:datamining]
+
 ## Meta chapters and resources
 
 Ordinary resources include Elemental Slurry, Microbuilders, Wealth, Sheltered Humans, Consumer Goods, Computronium Cubes, Biomulch, Vat-Grown Meat, Filtered Water, Alumina, Prismatic Tungsten, Scandium, Neuroweave, Drone Frame, Full-Dive VR Cradle, Preserved Brain and Compute Time.

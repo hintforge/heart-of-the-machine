@@ -1,7 +1,7 @@
 # Heart of the Machine -- Unlock rows: units and vehicles
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-19
+**last_reconciled:** 2026-12-25
 
 Every unlock row that grants a unit or a vehicle, with its condition and stage. Local source: the unlock tables.
 
@@ -60,7 +60,7 @@ _source: GameData/Configuration/1_MachineProject/Projects_Ch1.xml, GameData/Conf
 | Terror From Above (`TerrorFromAbove`) -> Wraith (Wraith) | automatic at Intelligence Class >= 5; blocked while flag IsPostFinalDoom_AndNotYetIntClass4 | no table row requires it (nothing in the tables is gated on it) | IC>=5 | late-game |
 | Flying Armory (`FlyingArmory`) -> Troopship (Troopship) | automatic at Intelligence Class >= 3; blocked while flag IsPostFinalDoom | no table row requires it (nothing in the tables is gated on it) | IC>=3 | none |
 | Escalation (`Escalation`) -> Mech Carrier (MechCarrier) | automatic at Intelligence Class >= 6; blocked while flag IsPostFinalDoom_AndNotYetIntClass4 | no table row requires it (nothing in the tables is gated on it) | IC>=6 | late-game |
-| New Headquarters (`NewHeadquarters`) -> Captured Battleship (StolenBattleship) | granted by game code only (no table row grants it) | no table row requires it (nothing in the tables is gated on it) | unknown | progression |
+| New Headquarters (`NewHeadquarters`) -> Captured Battleship (StolenBattleship) | granted by game code when you take over a space nations battleship; how: `consumables.md`, "Taking a battleship" | no table row requires it (nothing in the tables is gated on it) | Chapter Five+ | story |
 | Mind Thief (`MindThief`) -> Mindport (Mindport) | contemplation/event "Bootstrapped Mind" (choice 1); gates: ch>=0; IC>=2; automatic once chapter >= 2 (Chapter Two); blocked while flag IsPostFinalDoom | blocks event while owned NPCEvent: Bootstrapped Mind | Prologue+ | progression |
 
 _source: GameData/Configuration/1_Unlock/Unlock_Jobs.xml, GameData/Configuration/1_NPCEvent/Contemplation_Early.xml, GameData/Configuration/1_Unlock/Unlock_Vehicles.xml (local game files, version 2.010); CodeExternal/HotMExternalVisualizationCode/src/Logic/MachineLogic/Lesser/ExtraCode/EC_ItemDirectUse.cs (C# source shipped with the game, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:datamining]

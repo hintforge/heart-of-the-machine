@@ -59,6 +59,12 @@ _source: GameData/Configuration/1_MachineHandbookEntry/MachineHandbookEntries.xm
 
 ## Designs for Units and vehicles
 
+Early vehicles, developer advice for a dispersed counterattack: the Bastion is "really ideal" and the Cutter "will also work". The Cutter has 190 attack power and 5 action points, so one Cutter can reach a group and hit it hard without spending mental energy on reload or recharge. The Bastion has 230 attack power, 5 action points, 4 android pods, and firing hatches (androids do 90% of their damage from it; 75% from a Delivery Craft). The Troopship is for full attack power with Hot Drop (units leave it with no mental energy or action point cost).
+_source: https://steamcommunity.com/app/2001070/discussions/0/591785225582824715/ (Steam gameplay thread, developer reply, posted 2025-10-15, read 2026-12-20) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: build_ [Single source -- verify · class:developer-forum]
+
+No source found that ranks the Vehicular Development upgrade picks (Combat or Support Vehicle Drone Quality, Hull Strength, Armor Plating, Power, Engineering). Searched 2026-12-20: Steam gameplay threads, the Arcen wiki patch notes and the Arcen bug tracker. Per-pick sizes are in the game files (`IUP_DirectUnits.xml`, 2.010): Combat Hull Strength +70 (cap 350), Combat Drone Quality +50 (cap 250), Combat Power +35 (cap 350), Combat Armor Plating +14 (cap 70), Support Hull Strength +40 (cap 200), Support Drone Quality +80 (cap 400), Support Power +50 (cap 250), Support Engineering +30 (cap 300), Support Armor Plating +10 (cap 50). What the Power stat does in combat is not confirmed.
+_source: GameData/Configuration/1_UpgradeInt/IUP_DirectUnits.xml, 1_MachineVehicleType/MV_Vehicles.xml, 1_UpgradeRewardGroup/UpgradeRewardGroups.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · vector: build_ [Single source -- verify · class:datamining]
+
 Android archetypes: agility (Dynadroids), strength (Oxdroids), intelligence (Souldroids), infiltration (Infildroids), plus less combat-focused androids.
 _source: GameData/Configuration/1_MachineHandbookEntry/MachineHandbookEntries.xml (local game files, version 2.010) · capture: manual_paste · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · vector: build_ [Single source -- verify · class:datamining]
 
