@@ -26,12 +26,12 @@ _source: https://wiki.arcengames.com/index.php?title=HotM:Post_Kinship (develope
 | battle | what the number is | normal | hard | extreme | misery | tier |
 |---|---|---|---|---|---|---|
 | (Kinship) Get Back To Work | temples and structures gone, together, that lose it | 40 | 28 | 24 | 16 | late-game |
-| (Kinship) Setting The Terms | soldiers to turn, and as many executives | 15 | 16 | 16 | 16 | late-game |
-| (Kinship) The Battle For Souls | Choir Vessels to silence | 5 | 6 | 7 | 8 | late-game |
-| (Kinship) The Battle For Souls | believers converted that lose it | 48 | 36 | 25 | 15 | late-game |
-| (Kinship) The Battle For Souls | Choir Vessels at once | 1 | 1 | 2 | 2 | late-game |
+| (Kinship) Setting The Terms | soldiers to turn, and as many executives | 15 | 16 | 16 | 16 | story |
+| (Kinship) The Battle For Souls | Choir Vessels to silence | 5 | 6 | 7 | 8 | story |
+| (Kinship) The Battle For Souls | believers converted that lose it | 48 | 36 | 25 | 15 | story |
+| (Kinship) The Battle For Souls | Choir Vessels at once | 1 | 1 | 2 | 2 | story |
 | (Kinship) Compelling Evidence | extra enemy arrivals a turn once the ambush is set | 2 | 4 | 6 | 8 | story |
-| (Kinship) Unauthorized Reallocation | arson arrivals a turn added to the 2 to 16 that grow with your forest | 0 | 2 | 4 | 7 | progression |
+| (Kinship) Unauthorized Reallocation | arson arrivals a turn added to the 2 to 16 that grow with your forest | 0 | 2 | 4 | 7 | late-game |
 | (Kinship) Schelling Point | turns before the bombardment | 50 | 40 | 32 | 28 | story |
 | (Kinship) Schelling Point | turns to hold every mast | 5 | 7 | 10 | 12 | story |
 | (Kinship) The Inevitable Response | samples stolen that lose it | 15 | 12 | 8 | 5 | story |
